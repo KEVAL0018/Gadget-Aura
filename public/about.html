@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About &amp; Contact | GadgetAura</title>
+  <meta name="description" content="Learn about GadgetAura's mission, quality standards, team, and contact our support team.">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="module" src="/js/about.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="/index.html" class="brand-logo">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="12" rx="2"></rect>
+            <path d="M2 20h20"></path>
+          </svg>
+        </span>
+        <span>GadgetAura</span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/product.html">Products</a></li>
+          <li><a href="/about.html" aria-current="page">About &amp; Contact</a></li>
+          <li data-admin-only hidden><a href="/admin.html">Admin</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div id="header-auth-slot" class="header-auth-desktop"></div>
+        <button type="button" class="cart-btn" data-open-cart aria-label="Open shopping cart">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span>Cart</span>
+          <span class="cart-badge" data-cart-count>0</span>
+        </button>
+        <button
+          type="button"
+          id="drawer-open"
+          class="icon-btn mobile-menu-btn"
+          aria-label="Menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="drawer" id="mobile-drawer" aria-label="Navigation menu">
+    <div class="drawer-scroller">
+      <nav class="drawer-sheet" aria-label="Mobile">
+        <div class="drawer-head">
+          <strong>GadgetAura</strong>
+          <button type="button" id="drawer-close" class="btn btn-secondary btn-sm" aria-label="Close menu" autofocus>Close</button>
+        </div>
+        <ul class="drawer-nav">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/product.html">Products</a></li>
+          <li><a href="/about.html" aria-current="page">About &amp; Contact</a></li>
+          <li data-admin-only hidden><a href="/admin.html">Admin Dashboard</a></li>
+        </ul>
+        <div id="drawer-auth-slot" class="drawer-auth"></div>
+      </nav>
+    </div>
+  </dialog>
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-banner">
+      <div class="container">
+        <h1>About GadgetAura</h1>
+        <p>Your trusted partner for dependable mobile, audio, and laptop accessories since 2018.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container about-split">
+        <article class="surface-card">
+          <h2 class="section-title" style="margin-bottom: 1rem;">Our Mission</h2>
+          <p style="color: var(--ink-muted); margin-bottom: 1rem;">
+            At GadgetAura, we believe everyday tech accessories should be durable, well-engineered, and fairly priced. Founded in 2018, we work directly with certified manufacturers to curate cases, GaN power gear, sleeves, and workspace peripherals that hold up to daily travel and office use.
+          </p>
+          <p style="color: var(--ink-muted); margin-bottom: 1.25rem;">
+            Every item in our catalog is inspected before shipping and backed by transparent pricing and straightforward support.
+          </p>
+          <ul style="padding-inline-start: 1.2rem; display: grid; gap: 0.45rem; color: var(--ink);">
+            <li>100% Genuine &amp; safety-certified hardware</li>
+            <li>Free shipping on orders over $50</li>
+            <li>30-day money-back guarantee</li>
+            <li>Dedicated customer support team</li>
+          </ul>
+        </article>
+
+        <aside class="surface-card">
+          <h2 class="section-title" style="margin-bottom: 1.15rem;">Our Milestones</h2>
+          <div class="stats-grid">
+            <div class="stat-tile">
+              <div class="stat-value">10K+</div>
+              <div class="stat-label">Happy Customers</div>
+            </div>
+            <div class="stat-tile">
+              <div class="stat-value">500+</div>
+              <div class="stat-label">Tested SKUs</div>
+            </div>
+            <div class="stat-tile">
+              <div class="stat-value">98%</div>
+              <div class="stat-label">Satisfaction Rate</div>
+            </div>
+            <div class="stat-tile">
+              <div class="stat-value">5+ Yrs</div>
+              <div class="stat-label">Industry Experience</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-subtle">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Meet Our Team</h2>
+            <p class="section-subtitle">The people selecting and testing every GadgetAura release.</p>
+          </div>
+        </div>
+        <div class="team-grid">
+          <article class="team-card">
+            <div class="team-avatar" aria-hidden="true">SJ</div>
+            <h3>Sarah Johnson</h3>
+            <p style="color: var(--accent); font-weight: 600; margin-block: 0.25rem;">Founder &amp; CEO</p>
+            <p class="hint">15+ years leading consumer hardware product lines.</p>
+          </article>
+          <article class="team-card">
+            <div class="team-avatar" aria-hidden="true">MC</div>
+            <h3>Mike Chen</h3>
+            <p style="color: var(--accent); font-weight: 600; margin-block: 0.25rem;">Head of Engineering</p>
+            <p class="hint">Power delivery, USB-C PD, and audio testing lead.</p>
+          </article>
+          <article class="team-card">
+            <div class="team-avatar" aria-hidden="true">ED</div>
+            <h3>Emma Davis</h3>
+            <p style="color: var(--accent); font-weight: 600; margin-block: 0.25rem;">Operations Lead</p>
+            <p class="hint">Fulfillment quality, packaging, and customer care.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact-section" class="section">
+      <div class="container" style="max-inline-size: 720px;">
+        <div class="surface-card">
+          <h2 class="section-title" style="margin-bottom: 0.4rem;">Contact Support</h2>
+          <p class="section-subtitle" style="margin-bottom: 1.5rem;">
+            Have a question about compatibility, bulk orders, or shipping? Send us a message.
+          </p>
+
+          <div id="contact-status" class="form-alert" hidden aria-live="polite"></div>
+
+          <form id="contact-form" class="form-stack" action="/api/contact" method="POST">
+            <div class="field-row">
+              <div class="field">
+                <label for="contact-name">Full Name *</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  class="control"
+                  autocomplete="name"
+                  minlength="2"
+                  required
+                  data-error="contact-name-error"
+                >
+                <div id="contact-name-error" class="error-msg">Error: Enter your name (at least 2 characters).</div>
+              </div>
+
+              <div class="field">
+                <label for="contact-email">Email Address *</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  class="control"
+                  autocomplete="email"
+                  spellcheck="false"
+                  required
+                  data-error="contact-email-error"
+                >
+                <div id="contact-email-error" class="error-msg">Error: Enter a valid email address.</div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="contact-subject">Subject *</label>
+              <input
+                type="text"
+                id="contact-subject"
+                name="subject"
+                class="control"
+                minlength="2"
+                required
+                data-error="contact-subject-error"
+              >
+              <div id="contact-subject-error" class="error-msg">Error: Please include a brief subject.</div>
+            </div>
+
+            <div class="field">
+              <label for="contact-message">Message *</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                class="control"
+                minlength="5"
+                maxlength="2000"
+                required
+                data-error="contact-message-error"
+              ></textarea>
+              <div id="contact-message-error" class="error-msg">Error: Write a message of at least 5 characters.</div>
+            </div>
+
+            <button type="submit" id="contact-submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>GadgetAura</h3>
+          <p>Practical, durable accessories for mobile phones, laptops, and modern desks.</p>
+        </div>
+        <div>
+          <h3>Shop</h3>
+          <ul class="footer-links">
+            <li><a href="/product.html?category=Mobile%20Cases">Mobile Cases</a></li>
+            <li><a href="/product.html?category=Headphones">Headphones</a></li>
+            <li><a href="/product.html?category=Chargers">Chargers</a></li>
+            <li><a href="/product.html?category=Laptop%20Bags">Laptop Bags</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Company</h3>
+          <ul class="footer-links">
+            <li><a href="/about.html">About Us</a></li>
+            <li><a href="/product.html">All Products</a></li>
+            <li><a href="/login.html">My Account &amp; Orders</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 GadgetAura. All rights reserved.</span>
+        <span>30-Day Money-Back Guarantee</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

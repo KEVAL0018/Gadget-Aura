@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GadgetAura | Premium Mobile &amp; Laptop Accessories</title>
+  <meta name="description" content="Shop tested mobile cases, wireless headphones, GaN fast chargers, laptop sleeves, webcams, and mechanical keyboards at GadgetAura.">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="module" src="/js/home.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="/index.html" class="brand-logo">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="12" rx="2"></rect>
+            <path d="M2 20h20"></path>
+          </svg>
+        </span>
+        <span>GadgetAura</span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="/index.html" aria-current="page">Home</a></li>
+          <li><a href="/product.html">Products</a></li>
+          <li><a href="/about.html">About &amp; Contact</a></li>
+          <li data-admin-only hidden><a href="/admin.html">Admin</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div id="header-auth-slot" class="header-auth-desktop"></div>
+        <button type="button" class="cart-btn" data-open-cart aria-label="Open shopping cart">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span>Cart</span>
+          <span class="cart-badge" data-cart-count>0</span>
+        </button>
+        <button
+          type="button"
+          id="drawer-open"
+          class="icon-btn mobile-menu-btn"
+          aria-label="Menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="drawer" id="mobile-drawer" aria-label="Navigation menu">
+    <div class="drawer-scroller">
+      <nav class="drawer-sheet" aria-label="Mobile">
+        <div class="drawer-head">
+          <strong>GadgetAura</strong>
+          <button type="button" id="drawer-close" class="btn btn-secondary btn-sm" aria-label="Close menu" autofocus>Close</button>
+        </div>
+        <ul class="drawer-nav">
+          <li><a href="/index.html" aria-current="page">Home</a></li>
+          <li><a href="/product.html">Products</a></li>
+          <li><a href="/about.html">About &amp; Contact</a></li>
+          <li data-admin-only hidden><a href="/admin.html">Admin Dashboard</a></li>
+        </ul>
+        <div id="drawer-auth-slot" class="drawer-auth"></div>
+      </nav>
+    </div>
+  </dialog>
+
+  <main id="main-content" tabindex="-1">
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Everyday Tech Gear</span>
+          <h1 class="hero-title">Reliable accessories built for your daily setup.</h1>
+          <p class="hero-lead">
+            Upgrade your phone and laptop workflow with drop-tested MagSafe cases, 65W GaN fast chargers, ANC audio, and ergonomic desk essentials.
+          </p>
+          <div class="hero-cta">
+            <a href="/product.html" class="btn btn-primary">Shop All Products</a>
+            <a href="/about.html" class="btn btn-secondary">Why GadgetAura</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong>Free Shipping</strong>
+              <span>On orders over $50</span>
+            </div>
+            <div class="hero-stat">
+              <strong>30-Day Returns</strong>
+              <span>No-hassle guarantee</span>
+            </div>
+            <div class="hero-stat">
+              <strong>10,000+</strong>
+              <span>Verified customers</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img
+            src="/images/hero-setup.svg"
+            alt="Minimalist desk setup with laptop, smartphone, wireless headphones, and keyboard"
+            width="1200"
+            height="675"
+            fetchpriority="high"
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Shop by Category</h2>
+            <p class="section-subtitle">Explore essentials tailored to your devices.</p>
+          </div>
+          <a href="/product.html" class="btn btn-secondary btn-sm">View Full Catalog</a>
+        </div>
+
+        <div class="categories-grid">
+          <a href="/product.html?category=Mobile%20Cases" class="category-card">
+            <div class="category-thumb">
+              <img src="/images/case-iphone.svg" alt="Mobile Cases" width="400" height="400" loading="lazy">
+            </div>
+            <div class="category-meta">
+              <h3>Mobile Cases</h3>
+              <p>MagSafe &amp; armor protection</p>
+            </div>
+          </a>
+
+          <a href="/product.html?category=Headphones" class="category-card">
+            <div class="category-thumb">
+              <img src="/images/earbuds-pro.jpg" alt="Headphones" width="400" height="400" loading="lazy">
+            </div>
+            <div class="category-meta">
+              <h3>Headphones</h3>
+              <p>Wireless earbuds &amp; ANC</p>
+            </div>
+          </a>
+
+          <a href="/product.html?category=Chargers" class="category-card">
+            <div class="category-thumb">
+              <img src="/images/charger-gan.jpg" alt="Chargers" width="400" height="400" loading="lazy">
+            </div>
+            <div class="category-meta">
+              <h3>Chargers</h3>
+              <p>GaN adapters &amp; power banks</p>
+            </div>
+          </a>
+
+          <a href="/product.html?category=Laptop%20Bags" class="category-card">
+            <div class="category-thumb">
+              <img src="/images/laptop-backpack.jpg" alt="Laptop Bags" width="400" height="400" loading="lazy">
+            </div>
+            <div class="category-meta">
+              <h3>Laptop Bags</h3>
+              <p>Sleeves &amp; tech backpacks</p>
+            </div>
+          </a>
+
+          <a href="/product.html?category=Mics%20%26%20Webcams" class="category-card">
+            <div class="category-thumb">
+              <img src="/images/webcam-4k.jpg" alt="Mics and Webcams" width="400" height="400" loading="lazy">
+            </div>
+            <div class="category-meta">
+              <h3>Mics &amp; Webcams</h3>
+              <p>4K video &amp; clear audio</p>
+            </div>
+          </a>
+
+          <a href="/product.html?category=Keyboard%20%26%20Mouse" class="category-card">
+            <div class="category-thumb">
+              <img src="/images/keyboard-mech.svg" alt="Keyboard and Mouse" width="400" height="400" loading="lazy">
+            </div>
+            <div class="category-meta">
+              <h3>Keyboard &amp; Mouse</h3>
+              <p>Work &amp; desk comfort</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-subtle">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Featured Products</h2>
+            <p class="section-subtitle">Customer favorites currently in stock.</p>
+          </div>
+          <a href="/product.html" class="btn btn-primary btn-sm">Browse All</a>
+        </div>
+
+        <div id="featured-products-grid" class="products-grid" aria-live="polite">
+          <p>Loading featured products...</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3>Quality Certified</h3>
+            <p>Every charger, cable, and audio device passes multi-point safety and durability checks.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="1" y="3" width="15" height="13"></rect>
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                <circle cx="18.5" cy="18.5" r="2.5"></circle>
+              </svg>
+            </div>
+            <h3>Fast Dispatch</h3>
+            <p>Orders over $50 ship free with real-time tracking from our warehouse to your doorstep.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="1 4 1 10 7 10"></polyline>
+                <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+              </svg>
+            </div>
+            <h3>30-Day Guarantee</h3>
+            <p>Not the right fit? Return unused gear within 30 days for a straightforward refund.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </div>
+            <h3>Responsive Support</h3>
+            <p>Reach our product specialists anytime through the support form on our About page.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>GadgetAura</h3>
+          <p>Practical, durable accessories for mobile phones, laptops, and modern desks.</p>
+        </div>
+        <div>
+          <h3>Shop</h3>
+          <ul class="footer-links">
+            <li><a href="/product.html?category=Mobile%20Cases">Mobile Cases</a></li>
+            <li><a href="/product.html?category=Headphones">Headphones</a></li>
+            <li><a href="/product.html?category=Chargers">Chargers</a></li>
+            <li><a href="/product.html?category=Laptop%20Bags">Laptop Bags</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Company</h3>
+          <ul class="footer-links">
+            <li><a href="/about.html">About Us</a></li>
+            <li><a href="/about.html#contact-section">Contact Support</a></li>
+            <li><a href="/login.html">My Account &amp; Orders</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 GadgetAura. All rights reserved.</span>
+        <span>Built with Express &amp; MongoDB</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

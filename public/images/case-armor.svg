@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Ultra-Slim Matte Armor Case">
+  <defs>
+    <linearGradient id="armor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <filter id="sh2" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="#f4f6fb"/>
+  <ellipse cx="300" cy="515" rx="135" ry="22" fill="#cbd5e1" opacity="0.55"/>
+  <g filter="url(#sh2)">
+    <rect x="182" y="78" width="236" height="434" rx="42" fill="url(#armor)"/>
+    <rect x="194" y="90" width="212" height="410" rx="34" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4"/>
+    <rect x="204" y="102" width="96" height="96" rx="22" fill="#0f172a"/>
+    <circle cx="230" cy="128" r="15" fill="#334155"/>
+    <circle cx="230" cy="172" r="15" fill="#334155"/>
+    <circle cx="274" cy="150" r="15" fill="#334155"/>
+    <!-- Tactile side buttons -->
+    <rect x="175" y="185" width="7" height="36" rx="3" fill="#94a3b8"/>
+    <rect x="175" y="232" width="7" height="36" rx="3" fill="#94a3b8"/>
+    <rect x="418" y="205" width="7" height="54" rx="3" fill="#94a3b8"/>
+    <!-- Diagonal texture lines -->
+    <path d="M210 265 L390 265 M210 295 L390 295 M210 325 L390 325 M210 355 L390 355" stroke="#64748b" stroke-width="3" opacity="0.35"/>
+  </g>
+</svg>
